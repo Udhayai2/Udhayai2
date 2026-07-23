@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**Udhayai2/Udhayai2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Udhayai2 👋
 
-Here are some ideas to get you started:
+🚀 Frontend Developer from India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🌱 Learning Web Development
+- 💻 Building Crypto and Web Projects
+- ⚡ Interested in Blockchain and Open Source
+
+## Projects
+- 🔹 Crypto Live Tracker
+- 🔹 Personal Portfolio
+
+## Skills
+- HTML
+- CSS
+- JavaScript
+
+Thanks for visiting my profile! ⭐
